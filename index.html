@@ -14,7 +14,7 @@
 })();
 </script>
 <script>
-const APP = { version: '2.3.30' };
+const APP = { version: '2.3.49' };
 </script>
 <style>
  :root{--bg:#0f172a;--panel:#111827;--card:#1f2937;--line:#2b3545;--text:#e5e7eb;--muted:#9ca3af;--accent:#0ea5e9;--ink:#0b1220}
@@ -198,7 +198,7 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  <div>Version</div>
  <div>Skapad av: <span id="kundavisering_open" style="cursor:pointer">Patrik Lundgren</span></div>
  <div>Kontakt: patrik.lundgren@folksam.se</div>
- <div>Senast uppdaterad: 2026-11-03</div>
+ <div>Senast uppdaterad: 2026-11-19</div>
  <div>Internt stödverktyg för dokumentation, stödmaterial och praktiska arbetsverktyg.</div>
  </div>
  </div>
@@ -366,6 +366,20 @@ header.app .dropdown .menu{ z-index:20020 !important; }
 <button class="tool-trigger" id="valcentral_toggle" type="button" aria-expanded="false" style="justify-self:start">Visa alla kommuner</button>
 <div id="valcentral_list" style="display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 16px;background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;max-height:48vh;overflow:auto"><div>Alvesta</div><div>Aneby</div><div>Arvika</div><div>Avesta</div><div>Bengtsfors</div><div>Bollebygd</div><div>Borgholm</div><div>Borlänge</div><div>Dals-Ed</div><div>Degerfors</div><div>Ekerö</div><div>Eksjö</div><div>Emmaboda</div><div>Enköping</div><div>Essunga</div><div>Falun</div><div>Finspång</div><div>Färgelanda</div><div>Gagnef</div><div>Gislaved</div><div>Gnosjö</div><div>Grästorp</div><div>Götene</div><div>Hedemora</div><div>Herrljunga</div><div>Huddinge</div><div>Hultsfred</div><div>Hylte</div><div>Hällefors</div><div>Håbo</div><div>Högsby</div><div>Jokkmokk</div><div>Kalix</div><div>Kalmar</div><div>Karlstad</div><div>Kinda</div><div>Knivsta</div><div>Leksand</div><div>Lessebo</div><div>Lidingö</div><div>Lidköping</div><div>Linköping</div><div>Ljungby</div><div>Ludvika</div><div>Lysekil</div><div>Malå</div><div>Mark</div><div>Markaryd</div><div>Mellerud</div><div>Mjölby</div><div>Mora</div><div>Munkedal</div><div>Mönsterås</div><div>Mörbylånga</div><div>Norrköping</div><div>Nybro</div><div>Nykvarn</div><div>Nyköping</div><div>Nässjö</div><div>Orsa</div><div>Oskarshamn</div><div>Oxelösund</div><div>Pajala</div><div>Piteå</div><div>Robertsfors</div><div>Salem</div><div>Sigtuna</div><div>Skara</div><div>Skellefteå</div><div>Solna</div><div>Sotenäs</div><div>Storuman</div><div>Strängnäs</div><div>Strömstad</div><div>Sundbyberg</div><div>Sunne</div><div>Svenljunga</div><div>Säffle</div><div>Säter</div><div>Sävsjö</div><div>Södertälje</div><div>Tanum</div><div>Tierp</div><div>Tingsryd</div><div>Torsås</div><div>Tranemo</div><div>Trollhättan</div><div>Trosa</div><div>Uddevalla</div><div>Ulricehamn</div><div>Upplands Väsby</div><div>Upplands-Bro</div><div>Uppvidinge</div><div>Vaggeryd</div><div>Vara</div><div>Vaxholm</div><div>Vetlanda</div><div>Vimmerby</div><div>Vänersborg</div><div>Värmdö</div><div>Värnamo</div><div>Västervik</div><div>Växjö</div><div>Vårgårda</div><div>Ydre</div><div>Älmhult</div><div>Älvdalen</div><div>Älvkarleby</div><div>Älvsbyn</div><div>Åmål</div><div>Ånge</div><div>Östhammar</div><div>Överkalix</div></div>
 </div></div><div class="actions"><button class="btn-link" id="valcentral_close" type="button">Stäng</button></div></div></div>
+
+<!-- Medlemsspar modal -->
+<div aria-labelledby="medlemsspar_title" aria-modal="true" class="backdrop" id="medlemsspar_backdrop" role="dialog" style="display:none">
+<div class="modal" style="width:min(560px,94vw)">
+<header><h2 id="medlemsspar_title" style="margin:0;font-size:15px">Medlemsspar</h2></header>
+<div class="body">
+<div style="font-weight:700;margin-bottom:10px">Fackförbund med rätt till medlemsspar</div>
+<div style="display:grid;gap:2px">
+<div>GS</div><div>Handels</div><div>HRF</div><div>IF Metall</div><div>Kommunal</div><div>Livs</div><div>Pappers</div><div>Elektrikerförbundet</div><div>Fastighets</div><div>Fastigo (fd byggnads och målare)</div><div>Tjänstetandläkarna</div><div>Transport</div><div>SEKO</div><div>SEKO Sjöfolk</div>
+</div>
+</div>
+<div class="actions"><button class="btn-link" id="medlemsspar_close" type="button">Stäng</button></div>
+</div>
+</div>
 <!-- Barnbidrag modal -->
 <div aria-labelledby="bb_title" aria-modal="true" class="backdrop" id="bb_backdrop" role="dialog">
 <div class="modal" id="bb_modal" style="width:min(560px,94vw)">
@@ -595,7 +609,6 @@ header.app .dropdown .menu{ z-index:20020 !important; }
 <div id="repayment_tool_warn" class="muted" style="display:none;color:#fde68a;background:#251e0b;border:1px solid #795d19;border-radius:10px;padding:8px 10px">Välj situation och åtgärd samt fyll i motivering.</div>
 <div style="background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px 14px">
 <div class="muted" style="margin-bottom:4px">Förhandsvisning</div>
-<div id="repayment_tool_preview_heading" style="font-weight:700;text-decoration:underline;margin-bottom:4px"></div>
 <div id="repayment_tool_preview" style="white-space:pre-wrap">—</div>
 </div>
 </div>
@@ -703,36 +716,53 @@ header.app .dropdown .menu{ z-index:20020 !important; }
 <div class="actions"><button class="btn-link" id="tasks_copy_all" type="button">Kopiera allt</button><button class="btn-link" id="tasks_close" type="button">Stäng</button></div>
 </div>
 </div>
-<!-- Återköpstrappa modal -->
+<!-- Sparprodukter och avgifter modal -->
 <div aria-labelledby="fees_title" aria-modal="true" class="backdrop" id="fees_backdrop" role="dialog" style="display:none">
-<div class="modal" style="width:min(560px,94vw)">
-<header><h2 id="fees_title" style="margin:0;font-size:15px">Återköpstrappa</h2></header>
-<div class="body">
-<table>
-<thead>
-<tr><th>År</th><th>Avgift</th></tr>
-</thead>
+<div class="modal" style="width:min(1180px,97vw);max-height:92vh;display:flex;flex-direction:column">
+<header><h2 id="fees_title" style="margin:0;font-size:15px">Sparprodukter och avgifter</h2></header>
+<div class="body" style="overflow:auto">
+<div style="overflow-x:auto">
+<table style="min-width:900px;table-layout:fixed"><colgroup><col style="width:145px"><col><col><col></colgroup>
+<thead><tr><th>Egenskap</th><th>Privatägd kapitalförsäkring med traditionell förvaltning<br><span class="muted">PKAP-TRAD</span></th><th>Privatpension<br><span class="muted">PKAPTRD2</span></th><th>Privatägd kapitalförsäkring med fondförvaltning<br><span class="muted">PKAPFOND</span></th></tr></thead>
 <tbody>
-<tr><td>År 1</td><td>Inga återköp</td></tr>
-<tr><td>År 2</td><td>3% + 250 kr</td></tr>
-<tr><td>År 3</td><td>3% + 250 kr</td></tr>
-<tr><td>År 4</td><td>3% + 250 kr</td></tr>
-<tr><td>År 5</td><td>2% + 250 kr</td></tr>
-<tr><td>År 6</td><td>2% + 250 kr</td></tr>
-<tr><td>År 7</td><td>2% + 250 kr</td></tr>
-<tr><td>År 8</td><td>1% + 250 kr</td></tr>
-<tr><td>År 9</td><td>1% + 250 kr</td></tr>
-<tr><td>År 10</td><td>250 kr</td></tr>
-</tbody>
-</table>
-<p class="muted" style="margin-top:8px">Endast visning.</p>
+<tr><th>Fast avgift/år</th><td>288 kr</td><td>250 kr</td><td>120 kr med nedtrappning</td></tr>
+<tr><th>Kapitalavgift/år</th><td>0,8 %</td><td>0,5 %</td><td>0,4 % med nedtrappning<br><span class="muted">0,3 % för Medlemsspar med nedtrappning</span></td></tr>
+<tr><th>Premieavgift</th><td>1 %<br><span class="muted">0 % vid premietransaktion över 1 miljon kr</span></td><td>0 %</td><td>0 %</td></tr>
+<tr><th>Återköp</th><td>År 1: Inga återköp<br>År 2–4: 3 % + 250 kr<br>År 5–7: 2 % + 250 kr<br>År 8–9: 1 % + 250 kr<br>År 10: 250 kr</td><td>År 1: Inga återköp<br>År 2–4: 3 % + 250 kr<br>År 5–7: 2 % + 250 kr<br>År 8–9: 1 % + 250 kr<br>År 10: 250 kr</td><td>Ingen återköpsavgift</td></tr>
+<tr><th>Försäkringstid</th><td>10 år</td><td>15 år</td><td>0 år</td></tr>
+<tr><th>Utbetalning</th><td>Direktutbetalning.<br>Möjlighet till engångsutbetalning.</td><td>5–30 år</td><td>Direktutbetalning.<br>Möjlighet till engångsutbetalning.</td></tr>
+<tr><th>Målgrupp</th><td>Långsiktigt målsparande, pensionssparande.<br>Förberedelse inför pension.</td><td>Pensionssparande</td><td>Pensionssparande, målsparande eller buffert.</td></tr>
+</tbody></table></div>
+<details id="fees_steps" style="margin-top:12px;border:1px solid var(--line);border-radius:10px;background:var(--ink)">
+<summary style="cursor:pointer;padding:10px 12px;font-weight:700">Nedtrappning Fond</summary>
+<div style="padding:0 12px 12px"><table><thead><tr><th>Försäkringskapital</th><th>Avgift</th></tr></thead><tbody><tr><td>0–499 999 kr</td><td>0,40 % + 120 kr</td></tr><tr><td>500 000–999 999 kr</td><td>0,30 % + 120 kr</td></tr><tr><td>1 000 000–1 499 999 kr</td><td>0,20 %</td></tr><tr><td>1 500 000–1 999 999 kr</td><td>0,10 %</td></tr><tr><td>2 000 000 kr och uppåt</td><td>0 %</td></tr></tbody></table></div>
+</details>
+<details id="fees_steps_member" style="margin-top:10px;border:1px solid var(--line);border-radius:10px;background:var(--ink)">
+<summary style="cursor:pointer;padding:10px 12px;font-weight:700">Nedtrappning Fond – Medlemsspar</summary>
+<div style="padding:0 12px 12px"><table><thead><tr><th>Försäkringskapital</th><th>Avgift</th></tr></thead><tbody><tr><td>0–999 999 kr</td><td>0,30 % + 120 kr</td></tr><tr><td>1 000 000–1 499 999 kr</td><td>0,20 %</td></tr><tr><td>1 500 000–1 999 999 kr</td><td>0,10 %</td></tr><tr><td>2 000 000 kr och uppåt</td><td>0 %</td></tr></tbody></table></div>
+</details>
+<p class="muted" style="margin:10px 0 0">Prototyp. Uppgifterna behöver kontrolleras mot aktuellt och godkänt produktunderlag före publicering.</p>
 </div>
 <div class="actions"><button class="btn-link" id="fees_close" type="button">Stäng</button></div>
-</div>
-</div>
+</div></div>
 <script>
 (function(){
  const CHANGELOG = [
+   { ver:'2.3.46', date:'2026-11-19', items:[ 'Ny Funktion - Sparbeslut: ny orsak när kunden är nöjd med ett befintligt sparande på annat ställe.' ] },
+   { ver:'2.3.45', date:'2026-11-19', items:[ 'Ändring - Sparprodukter och avgifter: Medlemsspar visas under fondförvaltning med en egen nedtrappningstabell.' ] },
+   { ver:'2.3.44', date:'2026-11-19', items:[ 'Ändring - Sparprodukter och avgifter: Medlemsspar är borttaget och produktkolumnerna har jämnare utrymme.' ] },
+   { ver:'2.3.43', date:'2026-11-19', items:[ 'Ny Funktion - Fusklappar: prototypen Sparprodukter och avgifter ersätter Återköpstrappa.' ] },
+   { ver:'2.3.41', date:'2026-11-19', items:[ 'Ändring - Målsättning: pensionsmålet Belopp har fått en ny måltext.' ] },
+   { ver:'2.3.40', date:'2026-11-19', items:[ 'Ny Funktion - Sparbeslut: Annan sparnivå lägger automatiskt till Orsaken är att när ingen orsak är vald.' ] },
+   { ver:'2.3.39', date:'2026-11-19', items:[ 'Ny Funktion - Sparbeslut: fritext utan vald orsak inleds nu automatiskt med Orsaken är att.' ] },
+ { ver:'2.3.38', date:'2026-11-19', items:[ 'Ändring - Sparbeslut: orsaken heter nu Vill fundera.' ] },
+ { ver:'2.3.37', date:'2026-11-19', items:[ 'Ny Funktion - Sparbeslut: ny orsak för att fundera över rekommendationen innan beslut.' ] },
+ { ver:'2.3.36', date:'2026-11-19', items:[ 'Ny Funktion - Pensionsspar och Målspar kan nu använda sparformen Ej bestämd.' ] },
+ { ver:'2.3.35', date:'2026-11-19', items:[ 'Ändring - Sparbeslut: Beräknat sparbehov visas nu före Orsak till avrådan.' ] },
+ { ver:'2.3.34', date:'2026-11-19', items:[ 'Ändring - Tjänstepension: Direktflytt är borttaget från ITP.' ] },
+ { ver:'2.3.33', date:'2026-11-19', items:[ 'Ny Funktion - Fusklappar: Medlemsspar visar fackförbund med rätt till medlemsspar.' ] },
+ { ver:'2.3.32', date:'2026-11-19', items:[ 'Ändring - Återbetalningsskydd: rubrikerna är borttagna från alla textvarianter.' ] },
+ { ver:'2.3.31', date:'2026-11-19', items:[ 'Ändring - Riktålder: knapparna för att sätta pensionsålder är borttagna.' ] },
  { ver:'2.3.30', date:'2026-11-03', items:[ 'Ändring - Tjänstepension: instruktionstexten är borttagen från standardtexten vid avvaktan med beslut.' ] },
  { ver:'2.3.29', date:'2026-11-03', items:[ 'Ändring - Fusklappen heter nu Tillhör Valcentralen.' ] },
  { ver:'2.3.27', date:'2026-11-03', items:[ 'Ny Funktion - Fusklappar: du kan nu söka efter kommuner som tillhör Valcentralen.' ] },
@@ -1190,13 +1220,13 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  const REPAYMENT_QUICKTEXT = {
  id:'repayment', type:'snabbtext', title:'Återbetalningsskydd', order:30, enabled:true,
  init:function(api){
-  const button=q('module-repayment'), scenarios=[].slice.call(document.querySelectorAll('input[name="repayment_tool_scenario"]')), actions=[].slice.call(document.querySelectorAll('input[name="repayment_tool_action"]')), reason=q('repayment_tool_reason'), warn=q('repayment_tool_warn'), heading=q('repayment_tool_preview_heading'), preview=q('repayment_tool_preview'), clear=q('repayment_tool_clear'), copyBtn=q('repayment_tool_copy'), closeBtn=q('repayment_tool_close');
-  if(!button || !scenarios.length || !actions.length || !reason || !warn || !heading || !preview || !clear || !copyBtn || !closeBtn) return;
+  const button=q('module-repayment'), scenarios=[].slice.call(document.querySelectorAll('input[name="repayment_tool_scenario"]')), actions=[].slice.call(document.querySelectorAll('input[name="repayment_tool_action"]')), reason=q('repayment_tool_reason'), warn=q('repayment_tool_warn'), preview=q('repayment_tool_preview'), clear=q('repayment_tool_clear'), copyBtn=q('repayment_tool_copy'), closeBtn=q('repayment_tool_close');
+  if(!button || !scenarios.length || !actions.length || !reason || !warn || !preview || !clear || !copyBtn || !closeBtn) return;
   bindModal('repayment_tool_backdrop',['repayment_tool_close']);
   const SCENARIOS={
-   'rad1-decline':{ heading:'Vi rekommenderar enligt Råd1. Kunden väljer inte enligt vårt/Råd1:s förslag:', ending:'Du väljer att inte följa rekommendationen.' },
-   'other-decline':{ heading:'Vi rekommenderar annat alternativ. Kunden väljer inte enligt vårt förslag:', ending:'Du väljer att inte följa rekommendationen.' },
-   'other-follow':{ heading:'Vi rekommenderar annat alternativ. Kunden väljer enligt vårt förslag:', ending:'Du väljer att följa rekommendationen.' }
+   'rad1-decline':{ ending:'Du väljer att inte följa rekommendationen.' },
+   'other-decline':{ ending:'Du väljer att inte följa rekommendationen.' },
+   'other-follow':{ ending:'Du väljer att följa rekommendationen.' }
   };
   function selected(list){ const match=list.find(function(el){ return el.checked; }); return match ? match.value : ''; }
   function cleanReason(value){ return String(value||'').trim().replace(/[.!?]+$/,''); }
@@ -1204,16 +1234,16 @@ header.app .dropdown .menu{ z-index:20020 !important; }
    const scenario=SCENARIOS[selected(scenarios)], action=selected(actions), motivation=cleanReason(reason.value);
    if(!scenario || !action || !motivation) return null;
    const body='Efter genomgång av din familjesituation och dina behov har jag rekommenderat att återbetalningsskydd '+action+' på grund av '+motivation+'. '+scenario.ending;
-   return { heading:scenario.heading, body:body, full:scenario.heading+'\n'+body };
+   return { body:body, full:body };
   }
   function render(){
    const built=build();
    warn.style.display='none';
-   if(!built){ heading.textContent=''; preview.textContent='—'; return null; }
-   heading.textContent=built.heading; preview.textContent=built.body; return built;
+   if(!built){ preview.textContent='—'; return null; }
+   preview.textContent=built.body; return built;
   }
   function validate(){ const built=build(); if(built){ warn.style.display='none'; return built; } warn.textContent='Välj situation och åtgärd samt fyll i motivering.'; warn.style.display='block'; return null; }
-  function reset(){ scenarios.concat(actions).forEach(function(el){ el.checked=false; }); reason.value=''; warn.style.display='none'; heading.textContent=''; preview.textContent='—'; }
+  function reset(){ scenarios.concat(actions).forEach(function(el){ el.checked=false; }); reason.value=''; warn.style.display='none'; preview.textContent='—'; }
   button.addEventListener('click',function(e){ e.preventDefault(); reset(); openModal('repayment_tool_backdrop'); const first=scenarios[0]; if(first) first.focus(); });
   scenarios.concat(actions).forEach(function(el){ el.addEventListener('change',render); });
   reason.addEventListener('input',render);
@@ -1431,6 +1461,7 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  toggle.addEventListener('click',function(){ const show=list.style.display==='none'; list.style.display=show?'grid':'none'; toggle.textContent=show?'Dölj alla kommuner':'Visa alla kommuner'; toggle.setAttribute('aria-expanded',show?'true':'false'); });
  }
  },
+ { id:'medlemsspar', type:'fusklapp', title:'Medlemsspar', order:45, enabled:true, init:function(){ const button=q('module-medlemsspar'); if(!button||!q('medlemsspar_backdrop')) return; bindModal('medlemsspar_backdrop',['medlemsspar_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('medlemsspar_backdrop'); }); } },
  {
  id:'barnbidrag', type:'fusklapp', title:'Barnbidrag', order:10, enabled:true,
  init:function(api){
@@ -1454,7 +1485,7 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  }
  },
  { id:'slots', type:'fusklapp', title:'Tidsslottar', order:20, enabled:true, init:function(){ const button=q('module-slots'); if(!button||!q('slots_backdrop')) return; bindModal('slots_backdrop',['slots_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('slots_backdrop'); }); } },
- { id:'fees', type:'fusklapp', title:'Återköpstrappa', order:30, enabled:true, init:function(){ const button=q('module-fees'); if(!button||!q('fees_backdrop')) return; bindModal('fees_backdrop',['fees_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('fees_backdrop'); }); } },
+ { id:'fees', type:'fusklapp', title:'Sparprodukter och avgifter', order:30, enabled:true, init:function(){ const button=q('module-fees'); if(!button||!q('fees_backdrop')) return; bindModal('fees_backdrop',['fees_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('fees_backdrop'); }); } },
  { id:'skattexempel', type:'fusklapp', title:'Skattexempel', order:35, enabled:true, init:function(){ const button=q('module-skattexempel'); if(!button||!q('skattexempel_backdrop')) return; bindModal('skattexempel_backdrop',['skattexempel_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('skattexempel_backdrop'); }); } },
 
  RISK_TOOL,
