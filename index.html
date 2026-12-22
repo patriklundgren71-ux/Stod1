@@ -14,7 +14,7 @@
 })();
 </script>
 <script>
-const APP = { version: '2.3.49' };
+const APP = { version: '2.3.53' };
 </script>
 <style>
  :root{--bg:#0f172a;--panel:#111827;--card:#1f2937;--line:#2b3545;--text:#e5e7eb;--muted:#9ca3af;--accent:#0ea5e9;--ink:#0b1220}
@@ -198,7 +198,7 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  <div>Version</div>
  <div>Skapad av: <span id="kundavisering_open" style="cursor:pointer">Patrik Lundgren</span></div>
  <div>Kontakt: patrik.lundgren@folksam.se</div>
- <div>Senast uppdaterad: 2026-11-19</div>
+ <div>Senast uppdaterad: 2026-12-22</div>
  <div>Internt stödverktyg för dokumentation, stödmaterial och praktiska arbetsverktyg.</div>
  </div>
  </div>
@@ -722,16 +722,16 @@ header.app .dropdown .menu{ z-index:20020 !important; }
 <header><h2 id="fees_title" style="margin:0;font-size:15px">Sparprodukter och avgifter</h2></header>
 <div class="body" style="overflow:auto">
 <div style="overflow-x:auto">
-<table style="min-width:900px;table-layout:fixed"><colgroup><col style="width:145px"><col><col><col></colgroup>
-<thead><tr><th>Egenskap</th><th>Privatägd kapitalförsäkring med traditionell förvaltning<br><span class="muted">PKAP-TRAD</span></th><th>Privatpension<br><span class="muted">PKAPTRD2</span></th><th>Privatägd kapitalförsäkring med fondförvaltning<br><span class="muted">PKAPFOND</span></th></tr></thead>
+<table style="min-width:650px;table-layout:fixed"><colgroup><col style="width:145px"><col><col></colgroup>
+<thead><tr><th>Egenskap</th><th>Privatägd kapitalförsäkring med traditionell förvaltning<br><span class="muted">PKAP-TRAD</span></th><th>Privatägd kapitalförsäkring med fondförvaltning<br><span class="muted">PKAPFOND</span></th></tr></thead>
 <tbody>
-<tr><th>Fast avgift/år</th><td>288 kr</td><td>250 kr</td><td>120 kr med nedtrappning</td></tr>
-<tr><th>Kapitalavgift/år</th><td>0,8 %</td><td>0,5 %</td><td>0,4 % med nedtrappning<br><span class="muted">0,3 % för Medlemsspar med nedtrappning</span></td></tr>
-<tr><th>Premieavgift</th><td>1 %<br><span class="muted">0 % vid premietransaktion över 1 miljon kr</span></td><td>0 %</td><td>0 %</td></tr>
-<tr><th>Återköp</th><td>År 1: Inga återköp<br>År 2–4: 3 % + 250 kr<br>År 5–7: 2 % + 250 kr<br>År 8–9: 1 % + 250 kr<br>År 10: 250 kr</td><td>År 1: Inga återköp<br>År 2–4: 3 % + 250 kr<br>År 5–7: 2 % + 250 kr<br>År 8–9: 1 % + 250 kr<br>År 10: 250 kr</td><td>Ingen återköpsavgift</td></tr>
-<tr><th>Försäkringstid</th><td>10 år</td><td>15 år</td><td>0 år</td></tr>
-<tr><th>Utbetalning</th><td>Direktutbetalning.<br>Möjlighet till engångsutbetalning.</td><td>5–30 år</td><td>Direktutbetalning.<br>Möjlighet till engångsutbetalning.</td></tr>
-<tr><th>Målgrupp</th><td>Långsiktigt målsparande, pensionssparande.<br>Förberedelse inför pension.</td><td>Pensionssparande</td><td>Pensionssparande, målsparande eller buffert.</td></tr>
+<tr><th>Fast avgift/år</th><td>120 kr</td><td>120 kr med nedtrappning</td></tr>
+<tr><th>Kapitalavgift/år</th><td>0,8 % med nedtrappning</td><td>0,4 % med nedtrappning<br><span class="muted">0,3 % för Medlemsspar med nedtrappning</span></td></tr>
+<tr><th>Premieavgift</th><td>0 %</td><td>0 %</td></tr>
+<tr><th>Återköp</th><td>År 1: Inga återköp<br>År 2–4: 3 % + 250 kr<br>År 5–7: 2 % + 250 kr<br>År 8–9: 1 % + 250 kr<br>År 10: 250 kr</td><td>Ingen återköpsavgift</td></tr>
+<tr><th>Försäkringstid</th><td>10 år</td><td>0 år</td></tr>
+<tr><th>Utbetalning</th><td>Direktutbetalning.<br>Möjlighet till engångsutbetalning.</td><td>Direktutbetalning.<br>Möjlighet till engångsutbetalning.</td></tr>
+<tr><th>Målgrupp</th><td>Långsiktigt målsparande, pensionssparande.<br>Förberedelse inför pension.</td><td>Pensionssparande, målsparande eller buffert.</td></tr>
 </tbody></table></div>
 <details id="fees_steps" style="margin-top:12px;border:1px solid var(--line);border-radius:10px;background:var(--ink)">
 <summary style="cursor:pointer;padding:10px 12px;font-weight:700">Nedtrappning Fond</summary>
@@ -741,13 +741,21 @@ header.app .dropdown .menu{ z-index:20020 !important; }
 <summary style="cursor:pointer;padding:10px 12px;font-weight:700">Nedtrappning Fond – Medlemsspar</summary>
 <div style="padding:0 12px 12px"><table><thead><tr><th>Försäkringskapital</th><th>Avgift</th></tr></thead><tbody><tr><td>0–999 999 kr</td><td>0,30 % + 120 kr</td></tr><tr><td>1 000 000–1 499 999 kr</td><td>0,20 %</td></tr><tr><td>1 500 000–1 999 999 kr</td><td>0,10 %</td></tr><tr><td>2 000 000 kr och uppåt</td><td>0 %</td></tr></tbody></table></div>
 </details>
-<p class="muted" style="margin:10px 0 0">Prototyp. Uppgifterna behöver kontrolleras mot aktuellt och godkänt produktunderlag före publicering.</p>
+  <details id="fees_steps_trad" style="margin-top:10px;border:1px solid var(--line);border-radius:10px;background:var(--ink)">
+  <summary style="cursor:pointer;padding:10px 12px;font-weight:700">Nedtrappning PKAP-TRAD</summary>
+  <div style="padding:0 12px 12px"><table><thead><tr><th>Försäkringskapital</th><th>Kapitalavgift</th></tr></thead><tbody><tr><td>0–499 999 kr</td><td>0,80 %</td></tr><tr><td>500 000–999 999 kr</td><td>0,75 %</td></tr><tr><td>1 000 000–1 999 999 kr</td><td>0,70 %</td></tr><tr><td>2 000 000–2 999 999 kr</td><td>0,65 %</td></tr><tr><td>3 000 000–4 999 999 kr</td><td>0,60 %</td></tr><tr><td>5 000 000 kr och uppåt</td><td>0,55 %</td></tr></tbody></table>
+  <p class="muted" style="margin:10px 0 0">Den kapitalbaserade avgiftstrappan gäller endast för kunder i Lumera.</p></div>
+  </details>
 </div>
 <div class="actions"><button class="btn-link" id="fees_close" type="button">Stäng</button></div>
 </div></div>
 <script>
 (function(){
- const CHANGELOG = [
+   const CHANGELOG = [
+     { ver:'2.3.53', date:'2026-12-22', items:[ 'Ändring - Skattexempel: pension och lön kan ändras med ett gemensamt belopp.' ] },
+     { ver:'2.3.52', date:'2026-12-22', items:[ 'Ändring - Medlemsspar: den inledande informationstexten har tagits bort.' ] },
+   { ver:'2.3.51', date:'2026-12-22', items:[ 'Ändring - Sparprodukter och avgifter: prototypinformationen längst ned har tagits bort.' ] },
+     { ver:'2.3.50', date:'2026-12-22', items:[ 'Ändring - Sparprodukter och avgifter: Privatpension har tagits bort och PKAP-TRAD visar nya avgifter och nedtrappning.' ] },
    { ver:'2.3.46', date:'2026-11-19', items:[ 'Ny Funktion - Sparbeslut: ny orsak när kunden är nöjd med ett befintligt sparande på annat ställe.' ] },
    { ver:'2.3.45', date:'2026-11-19', items:[ 'Ändring - Sparprodukter och avgifter: Medlemsspar visas under fondförvaltning med en egen nedtrappningstabell.' ] },
    { ver:'2.3.44', date:'2026-11-19', items:[ 'Ändring - Sparprodukter och avgifter: Medlemsspar är borttaget och produktkolumnerna har jämnare utrymme.' ] },
@@ -969,6 +977,11 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  <div class="modal" style="width:min(700px,94vw)">
   <header><h2 id="skattexempel_title" style="margin:0;font-size:15px">Skattexempel</h2></header>
   <div class="body">
+   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+    <label for="skattexempel_amount" style="font-weight:600">Pension/lön per månad (kr)</label>
+    <input id="skattexempel_amount" type="number" min="0" max="100000000" step="100" inputmode="numeric" value="18000" style="width:140px" />
+   </div>
+   <div id="skattexempel_warn" class="muted" style="display:none;color:#fde68a;margin-bottom:8px">Ange ett belopp mellan 0 och 100 000 000 kr.</div>
    <table>
     <thead>
      <tr>
@@ -980,16 +993,17 @@ header.app .dropdown .menu{ z-index:20020 !important; }
     <tbody>
      <tr>
       <td>Ta ut hel pension och sluta arbeta</td>
-      <td>18 000 i pension<br>13 100 kvar efter skatt<br>Skatt: 27 %</td>
-      <td>18 000 i pension<br>14 900 kvar efter skatt<br>Skatt: 17 %</td>
+      <td><span data-tax-gross>18 000</span> i pension<br><span data-tax-net data-rate="27">13 100</span> kvar efter skatt<br>Skatt: 27 %</td>
+      <td><span data-tax-gross>18 000</span> i pension<br><span data-tax-net data-rate="17">14 900</span> kvar efter skatt<br>Skatt: 17 %</td>
      </tr>
      <tr>
       <td>Fortsätta arbeta och inte ta ut pension</td>
-      <td>18 000 i lön<br>14 900 kvar efter skatt<br>Skatt: 17 %</td>
-      <td>18 000 i lön<br>16 600 kvar efter skatt<br>Skatt: 8 %</td>
+      <td><span data-tax-gross>18 000</span> i lön<br><span data-tax-net data-rate="17">14 900</span> kvar efter skatt<br>Skatt: 17 %</td>
+      <td><span data-tax-gross>18 000</span> i lön<br><span data-tax-net data-rate="8">16 600</span> kvar efter skatt<br>Skatt: 8 %</td>
      </tr>
     </tbody>
    </table>
+   <p class="muted" style="margin:8px 0 0">Förenklat räkneexempel med oförändrade skattesatser. Belopp efter skatt avrundas till närmaste hundratal.</p>
   </div>
   <div class="actions">
    <button class="btn-link" id="skattexempel_close" type="button">Stäng</button>
@@ -1486,7 +1500,22 @@ header.app .dropdown .menu{ z-index:20020 !important; }
  },
  { id:'slots', type:'fusklapp', title:'Tidsslottar', order:20, enabled:true, init:function(){ const button=q('module-slots'); if(!button||!q('slots_backdrop')) return; bindModal('slots_backdrop',['slots_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('slots_backdrop'); }); } },
  { id:'fees', type:'fusklapp', title:'Sparprodukter och avgifter', order:30, enabled:true, init:function(){ const button=q('module-fees'); if(!button||!q('fees_backdrop')) return; bindModal('fees_backdrop',['fees_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('fees_backdrop'); }); } },
- { id:'skattexempel', type:'fusklapp', title:'Skattexempel', order:35, enabled:true, init:function(){ const button=q('module-skattexempel'); if(!button||!q('skattexempel_backdrop')) return; bindModal('skattexempel_backdrop',['skattexempel_close']); button.addEventListener('click', function(e){ e.preventDefault(); openModal('skattexempel_backdrop'); }); } },
+ { id:'skattexempel', type:'fusklapp', title:'Skattexempel', order:35, enabled:true, init:function(){
+   const button=q('module-skattexempel'), modal=q('skattexempel_backdrop'), amount=q('skattexempel_amount'), warn=q('skattexempel_warn');
+   if(!button||!modal||!amount||!warn) return;
+   bindModal('skattexempel_backdrop',['skattexempel_close']);
+   const fmt=n=>new Intl.NumberFormat('sv-SE',{maximumFractionDigits:0}).format(n).replace(/\u00a0/g,' ');
+   function update(){
+    const raw=amount.value.trim(), value=Number(raw);
+    if(raw==='' || !Number.isFinite(value) || value<0 || value>100000000){ warn.style.display='block'; return; }
+    warn.style.display='none';
+    modal.querySelectorAll('[data-tax-gross]').forEach(el=>{el.textContent=fmt(value);});
+    modal.querySelectorAll('[data-tax-net]').forEach(el=>{const rate=Number(el.dataset.rate);el.textContent=fmt(Math.round(value*(1-rate/100)/100)*100);});
+   }
+   amount.addEventListener('input',update);
+   button.addEventListener('click', function(e){ e.preventDefault(); update(); openModal('skattexempel_backdrop','skattexempel_amount'); });
+   update();
+  } },
 
  RISK_TOOL,
  OTHER_GOAL_QUICKTEXT,
